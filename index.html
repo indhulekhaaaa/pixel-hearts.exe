@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PIXEL HEARTS.exe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Floating hearts and flying kisses are drawn into this layer by script.js -->
+<div id="fx" aria-hidden="true"></div>
+<button id="music" aria-pressed="false">♪ Music: off</button>
+
+<main class="win">
+  <header class="bar"><span>♡ PIXEL HEARTS.exe</span><i>_ ▢ ✕</i></header>
+  <div class="screen">
+
+    <section class="scene active" id="s0">
+      <h1>Hello, sweetheart! ♡</h1>
+      <p>Someone made a little something just for you...</p>
+      <div class="bun"></div>
+      <button class="btn" data-go>Open your little surprise ♡</button>
+    </section>
+
+    <section class="scene" id="s1">
+      <h2>Hey, pretty human!</h2>
+      <div class="bun" data-wave></div>
+      <button class="btn" data-go>Aww, hi! ♡</button>
+    </section>
+
+    <section class="scene" id="s2">
+      <div class="sky"></div>
+      <h2>Do you know how special you are?</h2>
+      <p>(Spoiler: very, very special.)</p>
+      <button class="btn" data-go>Tell me more ♡</button>
+    </section>
+
+    <section class="scene" id="s3">
+      <h2>Here's a tiny reminder...</h2>
+      <div class="msgs"></div>
+      <button class="btn" id="b3">Show me ♡</button>
+    </section>
+
+    <section class="scene" id="s4">
+      <h2>Tap a card ♡</h2>
+      <div class="grid"></div>
+      <button class="btn" data-go>Continue ♡</button>
+    </section>
+
+    <section class="scene" id="s5">
+      <div class="stage solo"><div class="bun"></div></div>
+      <h2 id="t5" class="mwah">&nbsp;</h2>
+      <p id="f5" class="fade">Sending you a million flying kisses and the biggest hugs!</p>
+      <button class="btn hide" id="n5" data-go>Next ♡</button>
+    </section>
+
+    <section class="scene" id="s6">
+      <div class="stage">
+        <div class="b b1 bun"></div>
+        <div class="b b2 bun" data-pink></div>
+      </div>
+      <h2 id="t6" class="fade">You're never short of love here. ♡</h2>
+      <button class="btn hide" id="n6" data-go>Read my letter ♡</button>
+    </section>
+
+    <section class="scene" id="s7">
+      <div class="letter" id="letter"></div>
+      <button class="btn" id="replay">Experience the magic again ♡</button>
+    </section>
+
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
